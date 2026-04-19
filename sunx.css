@@ -1,0 +1,44 @@
+body{
+    background-color: white;
+    text-align: center;
+}
+
+.card{
+    outline: 2px solid rgb(96, 93, 93);
+    margin: 25px;
+    width: fit-content;
+    gap: 4px;
+    border-radius: 10px;
+    transition: 0.7s;
+    display: inline-block;
+    box-shadow: 0 2px 0 2px black;   
+}
+.card:hover{
+    box-shadow: 0 8px 16px rgb(108, 69, 69);
+}
+.card2{
+    outline: 2px solid bisque;
+    margin: 25px;
+    width: fit-content;
+    gap: 4px;
+    border-radius: 10px;
+    transition: 0.7s;
+    display: inline-block;
+    box-shadow: 0 2px 0 2px blanchedalmond;
+    }
+.card2:hover{
+    box-shadow: 0 8px 16px rosybrown;
+}
+.card3{
+    outline: 2px solid bisque;
+    margin: 25px;
+    display: inline-block;
+    width: fit-content;
+    gap: 4px;
+    border-radius: 10px;
+    transition: 0.7s;
+    box-shadow: 0 2px 0 2px burlywood;
+}
+.card3:hover{
+    box-shadow: 0 8px 16px rgb(193, 139, 68);
+}
